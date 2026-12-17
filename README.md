@@ -8,7 +8,7 @@ An entry for make.fun's [Kitchen Perfumery: An Inspired-by Libre Recipe](https:/
 
 ## What it does
 
-`main.py` (Python 3, standard library only) writes the entry to `/output/entry.txt`. The output is deterministic: every run writes the same 684 characters, within the 1–800 character gate.
+`main.py` (Python 3, standard library only) writes the entry to `/output/entry.txt` and asserts that all ten listed notes are present before writing. The output is deterministic: every run writes the same 684 characters, within the 1–800 character gate.
 
 > Lavender Freedom (original, inspired by Libre's public notes) — one 30 g bottle
 > Top: lavender oil 1.2 g, mandarin oil 0.9 g, blackcurrant bud absolute 0.3 g, petitgrain oil 0.6 g
