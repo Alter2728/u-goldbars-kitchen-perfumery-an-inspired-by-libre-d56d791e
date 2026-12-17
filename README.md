@@ -19,7 +19,7 @@ An entry for make.fun's [Kitchen Perfumery: An Inspired-by Libre Recipe](https:/
 > Macerate: rest dark and cool 14 days, shaking gently daily; spray-test on paper, rest 2 more days if sharp.
 > Safety: patch-test one spray inside the elbow; wait 24 hours and skip use if it itches or reddens.
 
-Lavender leads top and heart over mandarin, blackcurrant and petitgrain; orange blossom and jasmine bloom in the heart; musk, vanilla, cedar and an ambergris accord anchor the base. Amounts total exactly 30.0 g, so a beginner can weigh the whole bottle on a kitchen scale, and the method is shake, macerate 14 days in the dark, patch-test.
+Lavender leads top and heart over mandarin, blackcurrant and petitgrain; orange blossom and jasmine bloom in the heart; musk, vanilla, cedar and an ambergris accord anchor the base. The fragrance oils and perfumer's alcohol add up to exactly 30.0 g — no percentage maths needed — so a beginner can weigh each line straight onto a kitchen scale and know the finished bottle is complete, then just shake, macerate 14 days in the dark, and patch-test.
 
 ## Run it
 
